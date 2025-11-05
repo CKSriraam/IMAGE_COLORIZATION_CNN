@@ -18,7 +18,7 @@ It takes grayscale images as input and predicts their colored versions.
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/Karthi-Natarajan/image_colorization_cnn.git
+git clone :https://github.com/CKSriraam/IMAGE_COLORIZATION_CNN.git
 cd image_colorization_cnn
 
 python -m venv venv
